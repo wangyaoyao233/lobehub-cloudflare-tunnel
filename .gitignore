@@ -1,0 +1,18 @@
+# Local secrets and machine-specific environment
+.env
+.env.*
+!.env.example
+
+# Runtime data
+data/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
